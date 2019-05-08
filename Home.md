@@ -4,6 +4,7 @@ Welcome to the ovs wiki!
 
 ```
 +--ovs
+|   +--datapath
 |   +--include
 |   +--lib
 |   +--ovsdb
